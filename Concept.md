@@ -9,7 +9,7 @@ Noodles for foreign language
 *Internal*
 
 1. **Integrate your learning with real life** - The best learning comes from experience; from doing, being, living. Language learning has too long been isolated in the land of theory; training ground drills but never playing a match. Now the classroom & the real world are one and the same. Now there's no leash, watch yourself flourish.
-- Record yourself on the spot in real life situations > add real context to your study content, easily.
+-- Record yourself on the spot in real life situations > add real context to your study content, easily.
 2. **DIY learning** - Take control of your own learning. Remember self-reliance? We're bringing it back. Say au revoir to boring, spoon-fed, generic content that you don't give a X about. Say sawatdee khrap to 
 - Create your own study content for better learning outcomes. DIY means you plant deeper mental roots, study material with real & vivid context.
 3. **Soak the brain with song; sing like a bird** - The brain responds to music like nothing else. Has anyone ever had line after line of rhythm-less prose stuck in their head before? I don't think so. But add a melody and you'll recognise (read: learn) it forever. Add a melody and you'll sing (read: speak) it without thinking.
