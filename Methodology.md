@@ -7,11 +7,11 @@
     - Phrasing should be natural, conversational, comfortable spoken form - not formal, rigid, written-style phrasing (unless you particularly want to train yourself in this style)
 4. **`Add flour`** Add corresponding text to go with audio egg
 5. **`Make raw noodle`** Make individual phrase
-6. **`Make dough`** Convert-to-phrase
-Find native speaker tutor with good comprehension in your {base} language
-Assuming your goal is to speak {target} language as proficiently and comfortably as possible, suggest native speaker is close in demographic profile to you as possible e.g. same gender, similar age, similar background/interests/style/social standing/social circles - i.e. someone whose “persona” you are happy to adopt when you speak {target} language → this will improve accuracy of acquisition and reproduction of learned phrases
-Repeat egg & flour: Repeat #3 & #4 for {target} language
-Tutor provides real, authentic phrasing that they themselves use in real life
+    - **`Make dough`** Convert-to-phrase
+6. **Find native speaker tutor** with good comprehension in your {base} language
+    - Assuming your goal is to speak {target} language as proficiently and comfortably as possible, suggest native speaker is close in demographic profile to you as possible e.g. same gender, similar age, similar background/interests/style/social standing/social circles - i.e. someone whose “persona” you are happy to adopt when you speak {target} language → this will improve accuracy of acquisition and reproduction of learned phrases
+    - **`Repeat egg & flour`** Repeat #3 & #4 for {target} language
+         - Tutor provides real, authentic phrasing that they themselves use in real life
 Add salt & water: Complete phrase by adding notes, difficulty, tags, type etc
 Make more raw noodles: Repeat #3 to #6 for other phrases
 Make noodle stack: Collate raw noodles (individual phrases) into a lesson
