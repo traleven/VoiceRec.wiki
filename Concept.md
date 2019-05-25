@@ -1,9 +1,3 @@
-Noodles for foreign language
-
-
-***
-
-
 ## 5 habits we are building
 
 *Internal*
