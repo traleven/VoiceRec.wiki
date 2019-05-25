@@ -12,4 +12,4 @@ Welcome to **Noodles for Foreign Language**!
 
 ***
 
-**[Noodlisms](https://github.com/traleven/VoiceRec/wiki/Noodlisms)**
+**[# Noodlisms](https://github.com/traleven/VoiceRec/wiki/Noodlisms)**
