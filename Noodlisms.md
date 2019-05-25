@@ -11,9 +11,9 @@
 - **Flour** - Text that corresponds to audio egg
 - **Raw** - A phrase or lesson that has not been through the composer process
 - **Raw noodle** - Phrase
--- Make & pull dough
--- Crack the egg & pull the dough to make raw noodles"	The process of adding other data (e.g. corresponding audio file, notes, difficulty, tags etc) to audio egg + text flour to make a phrase
-- (Raw) noodle stack - Lesson
+    - Make & pull dough
+    - Crack the egg & pull the dough to make raw noodles"	The process of adding other data (e.g. corresponding audio file, notes, difficulty, tags etc) to audio egg + text flour to make a phrase
+- **(Raw) noodle stack** - Lesson
 - **Broth/soup** - Background music
 - **Seasoning/spices** - Composer export settings
 - **Recipe** - The specific combination of all inputs into any given bowl of noodles: raw noodles (phrases) + broth (music) + spices (export settings)
