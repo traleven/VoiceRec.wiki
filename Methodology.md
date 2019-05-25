@@ -3,7 +3,7 @@
 1. **Determine immediate problems you are facing** - starting from absolute core
 2. **Determine phrases that would allow you to solve these problems** - e.g. in your base language
     - The phrases you select should by definition be the highest frequency phrases you personally encounter/require in real life that you have not yet acquired
-3. `**Crack egg:**` Record {base} language phrases - either in text or spoken (audio) form
+3. **`Crack egg:`** Record {base} language phrases - either in text or spoken (audio) form
 
 Phrasing should be natural, conversational, comfortable spoken form - not formal, rigid, written-style phrasing (unless you particularly want to train yourself in this style)
 Add flour: Add corresponding text to go with audio egg
