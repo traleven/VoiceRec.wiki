@@ -7,6 +7,7 @@
 
 ## Cooking
 
+- **Make noodles** - The end-to-end process of making phrases, collating them into lessons, adding music and exporting to boombox
 - **Egg** - Standalone audio file (in inbox)
 - **Flour** - Text that corresponds to audio egg
 - **Make dough** - Convert-to-phrase
