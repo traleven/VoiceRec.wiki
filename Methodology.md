@@ -42,6 +42,6 @@
     - Dedicated muscle-building programs in the gym are often based around 5~6 week training cycles e.g. intensive training 5-6 days a week for 6 weeks, then take a whole week off with no training. This lets the body completely recover and refuel, allowing you to level up in the next training cycle. Without the 1 week rest, theory goes that the body is not given sufficient rest and it will be difficult to make strength gains beyond that first cycle.
     - With Noodles and your language study in general, the implication is that it might not be necessary to do hours and hours of study/real life interaction every single day. It also means that it is probably fine, perhaps even beneficial, to take a whole week or more off without any study to give the brain time to consolidate everything it has been learning.
 
-#### This process of eating > exercising > rest is the cycle of human physical growth → and learning > using > rest is the cycle of language comprehension growth
+### This process of eating > exercising > rest is the cycle of human physical growth → and learning > using > rest is the cycle of language comprehension growth
 
 
