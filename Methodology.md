@@ -3,21 +3,21 @@
 1. **Determine immediate problems you are facing** - starting from absolute core
 2. **Determine phrases that would allow you to solve these problems** - e.g. in your base language
     - The phrases you select should by definition be the highest frequency phrases you personally encounter/require in real life that you have not yet acquired
-3. **`Crack egg`** Record {base} language phrases - either in text or spoken (audio) form
+3. **`Crack egg`** - record {base} language phrases - either in text or spoken (audio) form
     - Phrasing should be natural, conversational, comfortable spoken form - not formal, rigid, written-style phrasing (unless you particularly want to train yourself in this style)
-4. **`Add flour`** Add corresponding text to go with audio egg
-5. **`Make raw noodle`** Make individual phrase
-    - **`Make dough`** Convert-to-phrase
+4. **`Add flour`** - add corresponding text to go with audio egg
+5. **`Make raw noodle`** - make individual phrase
+    - **`Make dough`** - convert-to-phrase
 6. **Find native speaker tutor** with good comprehension in your {base} language
     - Assuming your goal is to speak {target} language as proficiently and comfortably as possible, suggest native speaker is close in demographic profile to you as possible e.g. same gender, similar age, similar background/interests/style/social standing/social circles - i.e. someone whose “persona” you are happy to adopt when you speak {target} language → this will improve accuracy of acquisition and reproduction of learned phrases
-    - **`Repeat egg & flour`** Repeat #3 & #4 for {target} language
+    - **`Repeat egg & flour`** - repeat #3 & #4 for {target} language
          - Tutor provides real, authentic phrasing that they themselves use in real life
-Add salt & water: Complete phrase by adding notes, difficulty, tags, type etc
-Make more raw noodles: Repeat #3 to #6 for other phrases
-Make noodle stack: Collate raw noodles (individual phrases) into a lesson
-Add broth: Select background music track
-Add seasoning/spices: Select composer export settings
-Cook noodles: Compose/export so noodles can be eaten (lesson can be studied)!
+    - **`Add salt & water`** - complete phrase by adding notes, difficulty, tags, type etc
+7. **Make more raw noodles:** Repeat #3 to #6 for other phrases
+8. **`Make noodle stack`** - collate raw noodles (individual phrases) into a lesson
+9. **`Add broth`** - select background music track
+10. **`Add seasoning/spices`** - select composer export settings
+11. **`Cook noodles`** - compose/export so noodles can be eaten (lesson can be studied)!
 
 
 # Dining Hall: Eat Noodles
