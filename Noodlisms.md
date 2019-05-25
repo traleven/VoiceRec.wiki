@@ -9,6 +9,7 @@
 
 - **Egg** - Standalone audio file (in inbox)
 - **Flour** - Text that corresponds to audio egg
+- **Make dough** - Convert-to-phrase
 - **Salt & water** - Notes, difficulty, tags, type etc + other metadata for each phrase
 - **Raw** - A phrase or lesson that has not been through the composer process
 - **Raw noodle** - Phrase
