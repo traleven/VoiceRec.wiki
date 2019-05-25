@@ -9,10 +9,10 @@
 
 - **Egg** - Standalone audio file (in inbox)
 - **Flour** - Text that corresponds to audio egg
+- **Salt & water** - Notes, difficulty, tags, type etc + other metadata for each phrase
 - **Raw** - A phrase or lesson that has not been through the composer process
 - **Raw noodle** - Phrase
-    - Make & pull dough
-    - "Crack the egg & pull the dough to make raw noodles" - the process of adding other data (e.g. corresponding audio file, notes, difficulty, tags etc) to audio egg + text flour to make a phrase
+    - "Make & pull dough to make raw noodles" - the process of adding other ingredients (e.g. {target} egg & flour + salt & water) to {base} audio egg + text flour to make a phrase
 - **(Raw) noodle stack** - Lesson
 - **Broth/soup** - Background music
 - **Seasoning/spices** - Composer export settings
