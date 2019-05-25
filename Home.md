@@ -6,6 +6,6 @@ Welcome to **Noodles for Foreign Language**!
 
 **[1) Concept](https://github.com/traleven/VoiceRec/wiki/Concept)**
 
-**[2) Methodology](https://github.com/traleven/VoiceRec/wiki/Use-cases)**
+**[2) Methodology](https://github.com/traleven/VoiceRec/wiki/Methodology)**
 
 **[3) Use cases](https://github.com/traleven/VoiceRec/wiki/Use-cases)**
