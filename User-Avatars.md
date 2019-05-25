@@ -1,1 +1,1 @@
-![Noodles user avatars](https://drive.google.com/open?id=1a9XZkvr0E-d9foZL1lPEfgd9Km5Ftzha)
+![Noodles user avatars](https://drive.google.com/drive/u/0/folders/1BE5-l0BRVK1sdevxh2ZP4Q35z04bNi7O)
