@@ -14,6 +14,7 @@
 - **Raw** - A phrase or lesson that has not been through the composer process
 - **Raw noodle** - Phrase
     - "Make & pull dough to make raw noodles" - the process of adding other ingredients (e.g. {target} egg & flour + salt & water) to {base} audio egg + text flour to make a phrase
+- **Make raw noodle** - Make/populate/complete a phrase
 - **(Raw) noodle stack** - Lesson
 - **Broth/soup** - Background music
 - **Seasoning/spices** - Composer export settings
