@@ -1,7 +1,7 @@
 ## Shop Floor
 
-- **Kitchen** -	Pre-"cook" actions - e.g. create audio egg, create phrase, create lesson, select music, select export settings, composer
-- **Dining room** - Post-"cook" actions - e.g. study/listen to composed lessons
+- **Kitchen** (back-of-house) -	Pre-"cook" actions - e.g. create audio egg, create phrase, create lesson, select music, select export settings, composer
+- **Dining Hall** (front-of-house) - Post-"cook" actions - e.g. study/listen to composed lessons
 - **Fridge** - Inbox - where you keep raw ingredients (i.e. eggs)
 - **Recipe book** - Lesson Manager
 
