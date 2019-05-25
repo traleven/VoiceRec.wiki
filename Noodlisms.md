@@ -1,4 +1,4 @@
-## Sections
+## Shop Floor
 
 - **Kitchen** -	Pre-"cook" actions - e.g. create audio egg, create phrase, create lesson, select music, select export settings, composer
 - **Dining room** - Post-"cook" actions - e.g. study/listen to composed lessons
