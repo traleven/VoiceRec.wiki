@@ -1,7 +1,7 @@
 ## Sections
 
-- **Kitchen** -	pre-"cook" actions - e.g. create audio egg, create phrase, create lesson, select music, select export settings, composer
-- **Dining room** - post-"cook" actions - e.g. study/listen to composed lessons
+- **Kitchen** -	Pre-"cook" actions - e.g. create audio egg, create phrase, create lesson, select music, select export settings, composer
+- **Dining room** - Post-"cook" actions - e.g. study/listen to composed lessons
 - **Fridge** - Inbox - where you keep raw ingredients (i.e. eggs)
 - **Recipe book** - Lesson Manager
 
@@ -12,7 +12,7 @@
 - **Raw** - A phrase or lesson that has not been through the composer process
 - **Raw noodle** - Phrase
     - Make & pull dough
-    - Crack the egg & pull the dough to make raw noodles"	The process of adding other data (e.g. corresponding audio file, notes, difficulty, tags etc) to audio egg + text flour to make a phrase
+    - "Crack the egg & pull the dough to make raw noodles" - the process of adding other data (e.g. corresponding audio file, notes, difficulty, tags etc) to audio egg + text flour to make a phrase
 - **(Raw) noodle stack** - Lesson
 - **Broth/soup** - Background music
 - **Seasoning/spices** - Composer export settings
