@@ -3,12 +3,11 @@
 1. **Determine immediate problems you are facing** - starting from absolute core
 2. **Determine phrases that would allow you to solve these problems** - e.g. in your base language
     - The phrases you select should by definition be the highest frequency phrases you personally encounter/require in real life that you have not yet acquired
-3. **`Crack egg:`** Record {base} language phrases - either in text or spoken (audio) form
-
-Phrasing should be natural, conversational, comfortable spoken form - not formal, rigid, written-style phrasing (unless you particularly want to train yourself in this style)
-Add flour: Add corresponding text to go with audio egg
-Make raw noodle: Make individual phrase
-Make dough: Convert-to-phrase
+3. **`Crack egg`** Record {base} language phrases - either in text or spoken (audio) form
+    - Phrasing should be natural, conversational, comfortable spoken form - not formal, rigid, written-style phrasing (unless you particularly want to train yourself in this style)
+4. **`Add flour`** Add corresponding text to go with audio egg
+5. **`Make raw noodle`** Make individual phrase
+6. **`Make dough`** Convert-to-phrase
 Find native speaker tutor with good comprehension in your {base} language
 Assuming your goal is to speak {target} language as proficiently and comfortably as possible, suggest native speaker is close in demographic profile to you as possible e.g. same gender, similar age, similar background/interests/style/social standing/social circles - i.e. someone whose “persona” you are happy to adopt when you speak {target} language → this will improve accuracy of acquisition and reproduction of learned phrases
 Repeat egg & flour: Repeat #3 & #4 for {target} language
