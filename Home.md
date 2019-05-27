@@ -1,6 +1,6 @@
 Welcome to **Noodles for Foreign Language**!
 
-歡迎來到面面語樂!
+歡迎來到語樂面!
 
 ***
 
