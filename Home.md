@@ -10,6 +10,8 @@ Welcome to **Noodles for Foreign Language**!
 
 **[3) Use cases](https://github.com/traleven/VoiceRec/wiki/Use-cases)**
 
+**[# Noodlisms](https://github.com/traleven/VoiceRec/wiki/Noodlisms)**
+
 ***
 
-**[# Noodlisms](https://github.com/traleven/VoiceRec/wiki/Noodlisms)**
+**[Ethos](https://github.com/traleven/VoiceRec/wiki/Ethos)**
