@@ -14,4 +14,6 @@ Welcome to **Noodles for Foreign Language**!
 
 ***
 
+**[Mission](https://github.com/traleven/VoiceRec/wiki/Mission)**
+
 **[Ethos](https://github.com/traleven/VoiceRec/wiki/Ethos)**
